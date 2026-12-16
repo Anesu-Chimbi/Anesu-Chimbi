@@ -114,7 +114,8 @@ text{font-family:JB,'JetBrains Mono',monospace}
 @media(prefers-reduced-motion:reduce){.sq,.tile,.drop,.ink,.lit,.branch{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}.sweep{display:none!important}}
 `;
 const rect=(x,y,w,h,fill,cls='sq',n=0,rx=2,extra='')=>`<rect class="${cls}" style="--n:${n}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" ${extra}/>`;
-const text=(x,y,str,size,color,extra='')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${color}" ${extra}>${esc(str)}</text>`;
+const textScale=1.15; // one knob for every card's type size
+const text=(x,y,str,size,color,extra='')=>`<text x="${x}" y="${y}" font-size="${+(size*textScale).toFixed(1)}" fill="${color}" ${extra}>${esc(str)}</text>`;
 const line=(x1,y1,x2,y2,color,width=2,cls='')=>`<path d="M${x1} ${y1} L${x2} ${y2}" fill="none" stroke="${color}" stroke-width="${width}" ${cls?`class="${cls}"`:''}/>`;
 async function writeCard(name,mode,w,h,body,plainText){
   const pal=palettes[mode];
@@ -235,7 +236,7 @@ for(const [mode,p] of entries){
     if(lines.length>3)lines[2]=lines[2].replace(/\W*\S*$/,'…');
     lines.slice(0,3).forEach((s,j)=>b+=text(38,140+j*19,s,10,p.muted));
     b+=rect(38,203,11,11,project.language==='Python'?p.blue:p.levels[3],'sq',i,5)+text(58,213,project.language.toUpperCase(),10,p.text);
-    let tx=38;for(let j=0;j<project.tags.length;j++){const tag=project.tags[j],tw=Math.min(150,tag.length*7+20);b+=`<rect x="${tx}" y="239" width="${tw}" height="28" rx="7" fill="${p.alt}" stroke="${p.border}"/>`+text(tx+10,257,tag,9,p.muted);tx+=tw+8;}
+    let tx=38;for(let j=0;j<project.tags.length;j++){const tag=project.tags[j],tw=Math.min(170,tag.length*7+24);b+=`<rect x="${tx}" y="239" width="${tw}" height="28" rx="7" fill="${p.alt}" stroke="${p.border}"/>`+text(tx+10,257,tag,9,p.muted);tx+=tw+8;}
     for(let j=0;j<10;j++)b+=rect(506,82+j*17,9,9,j%3?p.levels[1]:p.levels[3],'sq',j*3,2);
     await writeCard(`project-${i+1}`,mode,630,300,b,words);
   }
