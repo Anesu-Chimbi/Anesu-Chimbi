@@ -1,26 +1,54 @@
 {
   "username": "Anesu-Chimbi",
+  "name": "ANESU",
+  "role": "Geospatial data scientist and business consultant building reproducible pipelines, live dashboards and self-hosted data systems.",
+  "location": "Harare, Zimbabwe",
   "avatarUrl": "https://avatars.githubusercontent.com/u/58069615?v=4",
-  "name": "ANESU CHIMBI",
-  "tagline": "DATA SCIENTIST · GEOSPATIAL, PIPELINES & INFRASTRUCTURE",
-  "location": "HARARE, ZIMBABWE",
+  "accent": "red",
   "about": [
-    "I work with spatial data end to end: satellite imagery and models,",
-    "the databases and pipelines that feed them, and the servers they run on.",
-    "MSc Geo-Information Science, University of Twente.",
-    "Founder of EndFrame Labs, a self-hosted data platform I build and run myself."
+    { "message": "Running my Proxmox home lab behind data pipelines, dashboards and self-hosted services", "date": "TODAY" },
+    { "message": "Building scheduled public-data pipelines and a self-hosted geospatial tile server", "date": "THIS WEEK" },
+    { "message": "Shipped live Grid Carbon and Dutch Train Punctuality dashboards", "date": "2026" },
+    { "message": "Started geospatial research with an MSc thesis on coffee-farm biodiversity", "date": "2024" }
   ],
-  "stack": ["QGIS", "POSTGIS", "GOOGLE EARTH ENGINE", "ARCGIS", "R / SHINY", "LINUX", "PROXMOX", "DOCKER", "POSTGRESQL", "GITHUB ACTIONS"],
+  "stack": [
+    "R", "Python", "QGIS", "ArcGIS", "Google Earth Engine", "PostGIS", "PostgreSQL", "Proxmox VE",
+    "nginx", "Grafana", "Umami", "AdGuard Home", "Immich", "Uptime Kuma", "Beszel", "GitHub Actions"
+  ],
   "projects": [
-    ["EndFrame Labs", "Self-hosted data platform on Proxmox and Linux.", "https://endframelabs.co.zw/"],
-    ["Sustainable coffee in Europe", "Geospatial and sentiment analysis of 1,000 posts across 15 countries.", "https://github.com/Anesu-Chimbi/Sustainable-coffee-perceptions-EU"],
-    ["OpenStreetMap water toolkit", "Download, process and map water bodies with an interactive Shiny app.", "https://github.com/Anesu-Chimbi/Downloading-OSM-data-in-R"],
-    ["Coffee certification from space", "MSc research mapping biodiversity on Zimbabwe coffee farms.", "https://purl.utwente.nl/essays/101952"]
+    {
+      "name": "Sustainable coffee perceptions EU",
+      "url": "https://github.com/Anesu-Chimbi/Sustainable-coffee-perceptions-EU",
+      "description": "Geospatial and sentiment analysis of sustainable coffee discussions across Europe using R, the X API and GitHub Pages.",
+      "language": "R",
+      "tags": ["Geospatial", "Sentiment analysis", "Sustainability"]
+    },
+    {
+      "name": "Downloading OSM data in R",
+      "url": "https://github.com/Anesu-Chimbi/Downloading-OSM-data-in-R",
+      "description": "A toolkit to download, process and visualise OpenStreetMap water-body data in an interactive Shiny app.",
+      "language": "R",
+      "tags": ["OpenStreetMap", "Shiny", "Water"]
+    },
+    {
+      "name": "mapme.biodiversity",
+      "url": "https://github.com/Anesu-Chimbi/mapme.biodiversity",
+      "description": "Efficient analysis of spatial biodiversity datasets for global portfolios.",
+      "language": "R",
+      "tags": ["Biodiversity", "Spatial data", "Conservation"]
+    },
+    {
+      "name": "Python for geospatial analysis",
+      "url": "https://github.com/Anesu-Chimbi/python-for-geospatial-analysis",
+      "description": "A practical crash course in geospatial analysis with Python.",
+      "language": "Python",
+      "tags": ["Python", "GIS", "Learning resource"]
+    }
   ],
   "links": [
-    ["WEBSITE", "endframelabs.co.zw", "https://endframelabs.co.zw"],
-    ["GITHUB", "Anesu-Chimbi", "https://github.com/Anesu-Chimbi"],
-    ["LINKEDIN", "Albert Chimbi", "https://www.linkedin.com/in/albert-c-901484198"],
-    ["CONTACT", "Send a message", "https://endframelabs.co.zw/contact.html"]
+    { "label": "PHOTOGRAPHY", "value": "EndFrame Pictures", "url": "https://endframelabs.co.zw/photography.html", "icon": "photo" },
+    { "label": "GITHUB", "value": "Anesu-Chimbi", "url": "https://github.com/Anesu-Chimbi", "icon": "github" },
+    { "label": "LINKEDIN", "value": "albertc-901484198", "url": "https://www.linkedin.com/in/albertc-901484198", "icon": "linkedin" },
+    { "label": "EMAIL", "value": "anesuchimbi@gmail.com", "url": "mailto:anesuchimbi@gmail.com", "icon": "email" }
   ]
 }

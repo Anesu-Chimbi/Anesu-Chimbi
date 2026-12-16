@@ -1,8 +1,14 @@
-name: Profile cards
+name: Refresh profile cards
 
 on:
   push:
     branches: [main]
+    paths:
+      - 'profile/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+      - '!profile/cards/**'
   schedule:
     - cron: '17 4 * * *'
   workflow_dispatch:
@@ -23,19 +29,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Install image renderer
-        run: npm install --no-save sharp
-      - name: Draw profile cards
+          cache: npm
+      - run: npm ci
+      - name: Fetch public profile data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node profile/generate.mjs
-      - name: Save refreshed cards
+        run: npm run fetch
+      - run: npm run render
+      - name: Commit rendered cards when changed
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add profile/generated
+          git add README.md profile/cards
           if git diff --cached --quiet; then
-            echo "Cards are already up to date."
+            echo "No rendered changes."
           else
             git commit -m "Refresh animated profile cards [skip ci]"
             git push
