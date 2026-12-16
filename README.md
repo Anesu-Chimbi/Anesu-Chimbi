@@ -1,61 +1,50 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=C0392B&height=120&section=header" alt=""/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=C0392B&height=140&section=header" width="100%" alt="" />
+  <br/>
+  <img src="https://avatars.githubusercontent.com/u/58069615?v=4" width="112" alt="Anesu Chimbi" />
+  <h1>Anesu Chimbi</h1>
+  <p><strong>Data Scientist · Geospatial, Pipelines & Infrastructure</strong><br/>Harare, Zimbabwe · Founder of <a href="https://endframelabs.co.zw">EndFrame Labs</a></p>
+  <a href="https://endframelabs.co.zw"><img src="https://img.shields.io/badge/EndFrame_Labs-C0392B?style=for-the-badge" alt="EndFrame Labs" /></a>
+  <a href="https://www.linkedin.com/in/albert-c-901484198"><img src="https://img.shields.io/badge/LinkedIn-1f6feb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://endframelabs.co.zw/journal.html"><img src="https://img.shields.io/badge/Build_journal-30363d?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Build journal" /></a>
+</div>
 
-<a href="https://endframelabs.co.zw">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=24&duration=4000&pause=600&color=E74C3C&width=640&lines=Hi%2C+I'm+Anesu+Chimbi;Data+Scientist+%C2%B7+Geospatial%2C+Pipelines+%26+Infrastructure" alt="Anesu Chimbi, Data Scientist: Geospatial, Pipelines & Infrastructure"/>
-</a>
+## About
 
-```text
-$ whoami
-anesu chimbi · data scientist · harare, zimbabwe
+I work with spatial data end to end: satellite imagery and models, the databases and pipelines behind them, and the infrastructure they run on. I hold an MSc in Geo-Information Science from the University of Twente and build EndFrame Labs, a self-hosted data platform.
 
-$ cat about.txt
-I work with spatial data end to end: satellite imagery and models,
-the databases and pipelines that feed them, and the servers they run on.
-MSc Geo-Information Science, University of Twente.
-Founder of EndFrame Labs, a self-hosted data platform I build and run myself.
+Currently building scheduled pipelines that bring public datasets into PostgreSQL/PostGIS and feed live dashboards. The first focus is coffee prices and how sustainable coffee is discussed across Europe.
 
-$ ls now/
-scheduled-data-pipelines  live-dashboards  homelab-journal
-```
+## Selected work
 
-### What I've built
+| Project | What it does |
+| --- | --- |
+| [EndFrame Labs](https://endframelabs.co.zw/) | Self-hosted platform on Proxmox and Linux, with the build process documented in a [public journal](https://endframelabs.co.zw/journal.html). |
+| [Sustainable coffee perceptions in Europe](https://anesu-chimbi.github.io/Sustainable-coffee-perceptions-EU/) | Geospatial and sentiment analysis of 1,000 posts across 15 countries using R, tidytext, ggplot2 and Leaflet. |
+| [OpenStreetMap water toolkit](https://github.com/Anesu-Chimbi/Downloading-OSM-data-in-R) | Download, process and map water bodies, with an [interactive Shiny app](https://anesuchimbi.shinyapps.io/OSM_shiny_app/). |
+| [Coffee certification from space](https://purl.utwente.nl/essays/101952) | MSc research using satellite imagery to map biodiversity on coffee farms in Zimbabwe. |
 
-| Project | What it is |
-|---|---|
-| [**EndFrame Labs**](https://endframelabs.co.zw) | My studio and its self-hosted platform on Proxmox and Linux: website, analytics, monitoring and backups, run as code. Every build is written up in a [public journal](https://endframelabs.co.zw/journal.html) |
-| [**Sustainable coffee perceptions in Europe**](https://anesu-chimbi.github.io/Sustainable-coffee-perceptions-EU/) | Geospatial and sentiment analysis of 1,000 posts across 15 countries, in R with tidytext, ggplot2 and leaflet |
-| [**OpenStreetMap toolkit in R**](https://github.com/Anesu-Chimbi/Downloading-OSM-data-in-R) | Download, process and map OSM water bodies, with a [Shiny app](https://anesuchimbi.shinyapps.io/OSM_shiny_app/) for exploring them |
-| [**Coffee certification from space**](https://purl.utwente.nl/essays/101952) | MSc research: Random Forest classification of very-high-resolution and radar imagery to map biodiversity on coffee farms in Zimbabwe. Co-authored paper with Springer (in press) |
+## Tools
 
-### Tools I use
+**Geospatial & data:** QGIS · ArcGIS · Google Earth Engine · PostGIS · R · Shiny
 
-**Data and geospatial**
+**Infrastructure:** Linux · Proxmox · Docker · PostgreSQL · GitHub Actions
 
-[![Data](https://skillicons.dev/icons?i=r,py,postgres,gcp,aws)](https://skillicons.dev)
+## GitHub activity
 
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Google Earth Engine](https://img.shields.io/badge/Earth_Engine-4285F4?style=flat-square&logo=google&logoColor=white)
-![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=flat-square&logoColor=white)
-![Shiny](https://img.shields.io/badge/R_Shiny-276DC3?style=flat-square&logo=r&logoColor=white)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Anesu-Chimbi&show_icons=true&hide_border=true&theme=github_dark&title_color=C0392B&icon_color=C0392B" height="165" alt="GitHub profile statistics" />
+  <img src="https://streak-stats.demolab.com?user=Anesu-Chimbi&theme=github-dark-blue&hide_border=true&ring=C0392B&fire=C0392B&currStreakLabel=C0392B" height="165" alt="GitHub contribution streak" />
+</div>
 
-**Infrastructure**
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anesu-Chimbi&bg_color=0d1117&color=c9d1d9&line=C0392B&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+</div>
 
-[![Infrastructure](https://skillicons.dev/icons?i=linux,debian,docker,nginx,cloudflare,bash,powershell,git,github)](https://skillicons.dev)
+## Open to work
 
-### Currently building
+I’m open to data, infrastructure and consulting roles. See my [CV](https://endframelabs.co.zw/cv.html) or [get in touch](https://endframelabs.co.zw/contact.html).
 
-Scheduled pipelines that pull public datasets into PostgreSQL/PostGIS and feed dashboards that update themselves. First up: coffee prices and how sustainable coffee is talked about across Europe.
-
-### Connect
-
-[![Website](https://img.shields.io/badge/endframelabs.co.zw-C0392B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://endframelabs.co.zw)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/albertc-901484198)
-[![Journal](https://img.shields.io/badge/Build_journal-141C25?style=for-the-badge&logo=readthedocs&logoColor=white)](https://endframelabs.co.zw/journal.html)
-
-### Hiring?
-
-> [!TIP]
-> I'm open to data, infrastructure and consulting roles. Read my [CV online](https://endframelabs.co.zw/cv.html) or [get in touch](https://endframelabs.co.zw/contact.html).
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=C0392B&height=120&section=footer" alt=""/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=C0392B&height=100&section=footer" width="100%" alt="" />
+</div>
