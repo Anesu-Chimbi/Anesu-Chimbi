@@ -1,0 +1,26 @@
+{
+  "username": "Anesu-Chimbi",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/58069615?v=4",
+  "name": "ANESU CHIMBI",
+  "tagline": "DATA SCIENTIST · GEOSPATIAL, PIPELINES & INFRASTRUCTURE",
+  "location": "HARARE, ZIMBABWE",
+  "about": [
+    "I work with spatial data end to end: satellite imagery and models,",
+    "the databases and pipelines that feed them, and the servers they run on.",
+    "MSc Geo-Information Science, University of Twente.",
+    "Founder of EndFrame Labs, a self-hosted data platform I build and run myself."
+  ],
+  "stack": ["QGIS", "POSTGIS", "GOOGLE EARTH ENGINE", "ARCGIS", "R / SHINY", "LINUX", "PROXMOX", "DOCKER", "POSTGRESQL", "GITHUB ACTIONS"],
+  "projects": [
+    ["EndFrame Labs", "Self-hosted data platform on Proxmox and Linux.", "https://endframelabs.co.zw/"],
+    ["Sustainable coffee in Europe", "Geospatial and sentiment analysis of 1,000 posts across 15 countries.", "https://github.com/Anesu-Chimbi/Sustainable-coffee-perceptions-EU"],
+    ["OpenStreetMap water toolkit", "Download, process and map water bodies with an interactive Shiny app.", "https://github.com/Anesu-Chimbi/Downloading-OSM-data-in-R"],
+    ["Coffee certification from space", "MSc research mapping biodiversity on Zimbabwe coffee farms.", "https://purl.utwente.nl/essays/101952"]
+  ],
+  "links": [
+    ["WEBSITE", "endframelabs.co.zw", "https://endframelabs.co.zw"],
+    ["GITHUB", "Anesu-Chimbi", "https://github.com/Anesu-Chimbi"],
+    ["LINKEDIN", "Albert Chimbi", "https://www.linkedin.com/in/albert-c-901484198"],
+    ["CONTACT", "Send a message", "https://endframelabs.co.zw/contact.html"]
+  ]
+}
